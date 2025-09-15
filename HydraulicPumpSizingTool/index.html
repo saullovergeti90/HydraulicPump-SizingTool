@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cálculo de Bomba d'Água</title>
+  <link rel="stylesheet" href="style.css"> <!-- opcional, se quiser CSS externo -->
+</head>
+<body>
+  <h1>Calculadora de Bomba d'Água</h1>
+
+  <form id="form-bomba">
+    <label>Altura de bombeamento (m):
+      <input type="number" id="altura" required>
+    </label>
+    <label>Vazão desejada (litros/min):
+      <input type="number" id="vazao" required>
+    </label>
+    <button type="submit">Calcular</button>
+  </form>
+
+  <div id="resultado" style="display:none;"></div>
+
+  <!-- Aqui você importa o JavaScript externo -->
+  <script src="index.js" defer></script>
+</body>
+</html>
